@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Jennifer Visser 👋
 
-<!--
-**visserjennifer28-source/visserjennifer28-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Analytics Skills
+- SQL
+- Databricks
+- Power BI
+- Excel
+- Data Visualization
+- Business Intelligence
 
-Here are some ideas to get you started:
+## Current Projects
+- Bright Motors Car Sales Analytics
+- Coffee Shop Sales Analysis
+- BrightTV Viewer Analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect With Me
+LinkedIn: 
+Email: visserjennifer28@gmail.com
