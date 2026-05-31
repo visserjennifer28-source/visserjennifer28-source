@@ -14,5 +14,5 @@
 - BrightTV Viewer Analytics
 
 ## Connect With Me
-LinkedIn: 
+LinkedIn: https://www.linkedin.com/in/jennifer-visser-611603254?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 Email: visserjennifer28@gmail.com
